@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "shopify": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/shopify"
+    },
+    "shopify-pos": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/shopify-pos"
+    },
+    "bigcommerce": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/bigcommerce"
+    }
+  }
+}
