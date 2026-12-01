@@ -8,13 +8,13 @@
       "type": "http",
       "url": "https://api.universalmcp.app/mcp/shopify"
     },
-    "shopify-pos": {
+    "shiphero": {
       "type": "http",
-      "url": "https://api.universalmcp.app/mcp/shopify-pos"
+      "url": "https://api.universalmcp.app/mcp/shiphero"
     },
-    "bigcommerce": {
+    "katana": {
       "type": "http",
-      "url": "https://api.universalmcp.app/mcp/bigcommerce"
+      "url": "https://api.universalmcp.app/mcp/katana"
     }
   }
 }

@@ -6,11 +6,11 @@
     "shopify": {
       "url": "https://api.universalmcp.app/mcp/shopify"
     },
-    "shopify-pos": {
-      "url": "https://api.universalmcp.app/mcp/shopify-pos"
+    "shiphero": {
+      "url": "https://api.universalmcp.app/mcp/shiphero"
     },
-    "bigcommerce": {
-      "url": "https://api.universalmcp.app/mcp/bigcommerce"
+    "katana": {
+      "url": "https://api.universalmcp.app/mcp/katana"
     }
   }
 }
