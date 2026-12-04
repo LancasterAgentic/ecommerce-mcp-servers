@@ -42,7 +42,7 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,60
 
 ## Browse All 6,993 E-Commerce & Retail MCP Servers (29 Shards)
 
-Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under [`stacks/`](./stacks/) so GitHub and search crawlers index 100% of endpoints without truncation:
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](./stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints without truncation:
 
 | Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
 |---|---:|---|---:|---|
