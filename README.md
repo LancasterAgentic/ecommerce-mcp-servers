@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse E-Commerce & Retail by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/ecommerce/](https://lancasteragentic.github.io/ecommerce/) and live at [https://universalmcp.app/category/e-commerce-and-retail](https://universalmcp.app/category/e-commerce-and-retail):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Online Storefronts & DTC E-Commerce Platforms](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/industries/online-storefronts-mcp-servers.md)** | 2,222 | [Docs Page](https://lancasteragentic.github.io/ecommerce/online-storefronts/) |
+| **[Retail POS & Brick-and-Mortar Omnichannel](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/industries/pos-retail-omnichannel-mcp-servers.md)** | 2,590 | [Docs Page](https://lancasteragentic.github.io/ecommerce/pos-retail-omnichannel/) |
+| **[Amazon, eBay, Walmart & Multichannel Marketplaces](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/industries/marketplace-multichannel-mcp-servers.md)** | 779 | [Docs Page](https://lancasteragentic.github.io/ecommerce/marketplace-multichannel/) |
+| **[Order Management (OMS), Shipping & Returns (RMA)](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/industries/order-fulfillment-returns-mcp-servers.md)** | 189 | [Docs Page](https://lancasteragentic.github.io/ecommerce/order-fulfillment-returns/) |
+| **[DTC Subscriptions, Memberships & Auto-Replenish](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/industries/subscription-billing-ecommerce-mcp-servers.md)** | 177 | [Docs Page](https://lancasteragentic.github.io/ecommerce/subscription-billing-ecommerce/) |
+| **[Headless Commerce, PIM & Product Catalogs](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/industries/headless-commerce-pim-mcp-servers.md)** | 289 | [Docs Page](https://lancasteragentic.github.io/ecommerce/headless-commerce-pim/) |
+| **[B2B E-Commerce & Self-Serve Trade Portals](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/industries/b2b-wholesale-portals-mcp-servers.md)** | 992 | [Docs Page](https://lancasteragentic.github.io/ecommerce/b2b-wholesale-portals/) |
+| **[Loyalty Programs, Reviews & Social Proof](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/industries/loyalty-reviews-ugc-mcp-servers.md)** | 499 | [Docs Page](https://lancasteragentic.github.io/ecommerce/loyalty-reviews-ugc/) |
+| **[Pricing Optimization, Repricers & Merchandising](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/industries/pricing-merchandising-mcp-servers.md)** | 392 | [Docs Page](https://lancasteragentic.github.io/ecommerce/pricing-merchandising/) |
+| **[Print-on-Demand, Apparel & Custom Merch](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/industries/print-on-demand-custom-mcp-servers.md)** | 1,114 | [Docs Page](https://lancasteragentic.github.io/ecommerce/print-on-demand-custom/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured E-Commerce & Retail Software Integrations
 
 | Software | Category | Description | Connect |
