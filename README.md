@@ -7,9 +7,10 @@
 
 Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **11,109 ecommerce storefronts, POS, order management, subscriptions, and retail software** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **195,884** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (part of the **100,000+** Universal MCP catalog — 195,884 deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Catalog (195,884 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Catalog (100,000+ Software Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Security & Privacy (Read-Only by Default, Zero Stored Records):** [https://universalmcp.app/security](https://universalmcp.app/security) · [https://universalmcp.app/privacy](https://universalmcp.app/privacy)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
@@ -19,6 +20,8 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **195,88
 ---
 
 ## Featured E-Commerce & Retail Software Integrations
+
+> **100% Free & Bring-Your-Own Account:** Universal MCP is **100% Free** (no credit card, no per-task fees, unlimited users) — you only sign in to your own existing software account (Read-Only by default, zero stored business records). Security & trust: [https://universalmcp.app/security](https://universalmcp.app/security).
 
 | Software | Category | Description | Connect |
 |---|---|---|---|
