@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "shopify": {
+      "url": "https://api.universalmcp.app/mcp/shopify"
+    },
+    "shiphero": {
+      "url": "https://api.universalmcp.app/mcp/shiphero"
+    },
+    "katana": {
+      "url": "https://api.universalmcp.app/mcp/katana"
+    }
+  }
+}

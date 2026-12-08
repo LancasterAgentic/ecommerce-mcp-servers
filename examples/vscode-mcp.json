@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "shopify": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/shopify"
+    },
+    "shiphero": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/shiphero"
+    },
+    "katana": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/katana"
+    }
+  }
+}
