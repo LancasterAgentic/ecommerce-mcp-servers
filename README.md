@@ -2,13 +2,13 @@
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
+[![Pricing: Free for everyday apps · 14-day ERP trial](https://img.shields.io/badge/Pricing-Free%20for%20everyday%20apps%20%C2%B7%2014--day%20ERP%20trial-16a34a)](https://universalmcp.app/pricing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/LICENSE)
 
 > Universal MCP (by Lancaster Agentic LLC) connects e-commerce & retail software to ChatGPT, Claude, Gemini, and Copilot so teams can look up orders and fulfillment status, check inventory levels, review refunds, and track revenue with per-user read-only defaults, optional writes, and zero stored business records.
 Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **6,521 ecommerce storefronts, POS, order management, subscriptions, and retail software** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087** deduped software tools), **Free for everyday apps · 14-day free trial on ERPs & enterprise systems** (individuals and teams) with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
 - **Website & Full Catalog (95,087 Tools):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
