@@ -1,8 +1,8 @@
-# E-Commerce & Retail MCP Servers - Part 21 of 27 (252 Tools)
+# E-Commerce & Retail MCP Servers - Part 21 of 27 (251 Tools)
 
 [Back to E-Commerce & Retail Index](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/README.md) | [Previous Shard](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/stacks/part-020.md) | [Next Shard](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/stacks/part-022.md) | [Universal MCP Hub](https://github.com/LancasterAgentic/universalmcp) | [Full 95,087 Directory](https://universalmcp.app)
 
-Connect **ChatGPT, Claude, Gemini, Cursor, VS Code, and other AI tools** to **252 e-commerce & retail software tools** (`Insydz` through `SellerLion`) via [Universal MCP](https://universalmcp.app). **100% Free** for individuals and teams, operated by **Lancaster Agentic LLC**.
+Connect **ChatGPT, Claude, Gemini, Cursor, VS Code, and other AI tools** to **251 e-commerce & retail software tools** (`Insydz` through `SellerLion`) via [Universal MCP](https://universalmcp.app). **100% Free** for individuals and teams, operated by **Lancaster Agentic LLC**.
 
 - **Flagship Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Pattern:** `https://api.universalmcp.app/mcp/<slug>`
@@ -222,7 +222,6 @@ Connect **ChatGPT, Claude, Gemini, Cursor, VS Code, and other AI tools** to **25
 | [RepuestoSys](https://universalmcp.app/mcp/repuestosys) | E-Commerce & Retail | Cloud inventory and POS software for motorcycle parts stores in Venezuela, with web c... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/repuestosys) |
 | [Reqeast](https://universalmcp.app/mcp/reqeast) | E-Commerce & Retail | Native API testing client for HTTP, gRPC, WebSocket and more; imports OpenAPI and Pos... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/reqeast) |
 | [RestauNax](https://universalmcp.app/mcp/restaunax) | E-Commerce & Retail | Restaurant POS, online ordering, branded app, delivery, loyalty and marketing; $99/lo... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/restaunax) |
-| [RestocksAIO](https://universalmcp.app/mcp/restocksaio) | E-Commerce & Retail | Desktop and mobile app for sneaker inventory, multi-marketplace listings, and repricing. | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/restocksaio) |
 | [Retail Brilliance](https://universalmcp.app/mcp/retail-brilliance) | E-Commerce & Retail | All your retail training in one place. Brilliance is the place to find courses create... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/retail-brilliance) |
 | [RetailQ](https://universalmcp.app/mcp/retailq) | E-Commerce & Retail | Monitors and scores ecommerce structured data (JSON-LD) and sends optimized product f... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/retailq) |
 | [ReturnGuardian](https://universalmcp.app/mcp/returnguardian) | E-Commerce & Retail | Audits eCommerce product listings to flag missing detail and expectation gaps that dr... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/returnguardian) |

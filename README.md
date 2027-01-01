@@ -1,4 +1,4 @@
-# E-Commerce & Retail MCP Servers for ChatGPT, Claude & Gemini (6,521 Software Tools)
+# E-Commerce & Retail MCP Servers for ChatGPT, Claude & Gemini (6,520 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/LICENSE)
 
 > Universal MCP (by Lancaster Agentic LLC) connects e-commerce & retail software to ChatGPT, Claude, Gemini, and Copilot so teams can look up orders and fulfillment status, check inventory levels, review refunds, and track revenue with per-user read-only defaults, optional writes, and zero stored business records.
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **6,521 ecommerce storefronts, POS, order management, subscriptions, and retail software** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **6,520 ecommerce storefronts, POS, order management, subscriptions, and retail software** over stateless remote Streamable HTTP MCP.
 
 Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087** deduped software tools), **Free for everyday apps · 14-day free trial on ERPs & enterprise systems** (individuals and teams) with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
@@ -41,7 +41,7 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087
 
 ---
 
-## Browse All 6,521 E-Commerce & Retail MCP Servers (27 Shards)
+## Browse All 6,520 E-Commerce & Retail MCP Servers (27 Shards)
 
 Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards linked directly via `/blob/main/stacks/part-*.md` so GitHub and search crawlers index 100% of endpoints without truncation:
 
@@ -67,7 +67,7 @@ Every single software tool in this vertical is organized into fast-loading `40-8
 | **Part 018** | 248 | `urlDNA` to `SheetForShop` | 60.5 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/stacks/part-018.md) |
 | **Part 019** | 247 | `Similark` to `AppuSocial` | 60.4 KB | [Browse 247 Tools](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/stacks/part-019.md) |
 | **Part 020** | 250 | `Arbiship` to `InStockNotify` | 60.4 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/stacks/part-020.md) |
-| **Part 021** | 252 | `Insydz` to `SellerLion` | 60.6 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/stacks/part-021.md) |
+| **Part 021** | 251 | `Insydz` to `SellerLion` | 60.4 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/stacks/part-021.md) |
 | **Part 022** | 252 | `SellerPilot` to `Eretail Point` | 60.5 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/stacks/part-022.md) |
 | **Part 023** | 249 | `Estokinho` to `Yatra` | 60.4 KB | [Browse 249 Tools](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/stacks/part-023.md) |
 | **Part 024** | 241 | `Advanced Custom Field` to `NextFeed` | 60.6 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/ecommerce-mcp-servers/blob/main/stacks/part-024.md) |
